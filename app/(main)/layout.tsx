@@ -14,6 +14,9 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en">
+      <head>
+        <meta name="google-site-verification" content="ZvDzI5IE0v0iHi5vRPdjWDgG-P3kXItMA-rizdnczxo" />
+      </head>
       <body>
         <main className="min-h-screen flex items-center justify-center px-5 py-10 sm:px-8">
           <div className="flex w-full max-w-[850px] flex-col gap-10 sm:flex-row sm:items-center sm:gap-16 lg:gap-24">
