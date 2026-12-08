@@ -11,6 +11,15 @@ interface Projects {
 
 export const projects: Projects[] = [
   {
+    title: "The Original Transformer",
+    company: "",
+    date: "8 Nov. 2026",
+    desc: "A PyTorch implementation of the original Transformer interduced in 2017 in the research paper Attention Is All You Need.",
+    ghLink: "https://github.com/ChitrakshKataria/The-Original-Transformer",
+    slug: "the-original-transformer",
+  },
+
+  {
     title: "Machine/Deep Learning - Basics",
     company: "",
     date: "25th September 2026 - 5th October 2026.",
@@ -54,14 +63,6 @@ export const projects: Projects[] = [
     desc: "A archive of all the simulations in python",
     ghLink: "https://github.com/ChitrakshKataria/Simulations-in-Python",
     slug: "simulation-in-python",
-  },
-  {
-    title: "The Original Transformer",
-    company: "",
-    date: "8 Nov. 2026",
-    desc: "A PyTorch implementation of the original Transformer interduced in 2017 in the research paper Attention Is All You Need.",
-    ghLink: "https://github.com/ChitrakshKataria/The-Original-Transformer",
-    slug: "the-original-transformer",
   },
 ];
 
