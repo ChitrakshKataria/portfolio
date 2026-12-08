@@ -19,10 +19,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       </head>
       <body>
         <main className="min-h-screen flex items-center justify-center px-5 py-10 sm:px-8">
-          <div className="flex w-full max-w-[850px] flex-col gap-10 sm:flex-row sm:items-center sm:gap-16 lg:gap-24">
+          <div className="flex w-full max-w-[850px] flex-col gap-10 sm:flex-row sm:items-center sm:gap-16 lg:gap-24 sm:has-data-centered:grid sm:has-data-centered:max-w-none sm:has-data-centered:grid-cols-[minmax(7rem,1fr)_minmax(0,850px)_minmax(7rem,1fr)] sm:has-data-centered:gap-6 lg:has-data-centered:gap-12 sm:has-data-centered:[&>nav]:justify-self-end">
             <SideNav />
 
-            <div className="w-full min-w-0 max-w-[600px] text-center">
+            <div className="w-full min-w-0 max-w-[600px] text-center has-data-centered:max-w-[850px]">
               { children }
               <ClientSeperator />
               <ClientFooter />

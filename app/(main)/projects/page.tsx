@@ -4,7 +4,7 @@ import { projects } from "@/lib/projects";
 
 export default function ProjectPage() {
   return (
-    <div className="w-full md:w-[min(850px,calc(100vw-300px))] md:max-w-none">
+    <div data-centered className="w-full">
       <h1 className="text-2xl font-bold">Project Page</h1>
 
       <p className="mt-6">
@@ -13,16 +13,17 @@ export default function ProjectPage() {
 
       <div className="my-6 h-px w-full bg-border" />
 
-      <div className="grid w-full grid-cols-1 gap-5 lg:grid-cols-2">
+      <div className="flex w-full flex-wrap justify-center gap-5">
         {projects.map((project) => (
-          <DisplayCard
-            key={project.title}
-            title={project.title}
-            date={project.date}
-            description={project.desc}
-            ghLink={project.ghLink}
-            slug={project.slug}
-          />
+          <div key={project.title} className="flex w-full lg:w-[calc(50%-0.625rem)]">
+            <DisplayCard
+              title={project.title}
+              date={project.date}
+              description={project.desc}
+              ghLink={project.ghLink}
+              slug={project.slug}
+            />
+          </div>
         ))}
       </div>
     </div>
